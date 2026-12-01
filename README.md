@@ -1,5 +1,19 @@
 # SearXNG MCP Platform
 
+<!-- suite-landing-20261201 -->
+
+**Authenticated web search and retrieval**
+
+[Capacity](docs/capacity.md) · [Verification](docs/verification.md) · [Example configuration](examples/values-all-engines.yaml) · [Secure example](examples/values-all-engines-secure.yaml) · [Platform overview](docs/platform-overview-2026-12-01.md)
+
+| Current source evidence | Next qualification |
+|---|---|
+| TypeScript MCP/REST runtime, optional browser access, declarative workload configuration and resource controls. Capacity profiles are design inputs, not a measured concurrency or throughput guarantee. | Validate selected engines and feed policies; qualify authentication, URL/fetch protections, parser recovery, traffic bounds and representative load in your own deployment. Preserve explicit degraded states. |
+
+> **2026-12-01 · Evidence snapshot.** [#1](https://github.com/scoobydont-666/searxng-mcp-server-pub/pull/1) and [#2](https://github.com/scoobydont-666/searxng-mcp-server-pub/pull/2) merged source hardening for fallback/parsing, public URL filtering, input bounds and listener defaults. Consult exact release and verification evidence. Source, deployment and acceptance are different. The detailed reference below preserves earlier observations.
+
+<!-- /suite-landing-20261201 -->
+
 Authenticated web search for agents, applications, and an optional SSO browser
 interface. The repository contains the TypeScript MCP/API runtime, a complete
 Helm workload chart, declarative Flux delivery, Ansible bootstrap, engine and feed
